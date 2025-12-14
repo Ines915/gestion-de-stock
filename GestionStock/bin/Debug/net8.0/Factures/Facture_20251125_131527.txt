@@ -1,0 +1,15 @@
+﻿===============================================
+                FACTURE D'ACHAT                
+===============================================
+Date : 25/11/2025 13:15:27
+-----------------------------------------------
+1. Stylo bleu | 1,20 FCFA | Papeterie
+2. Stylo bleu | 1,20 FCFA | Papeterie
+3. Stylo bleu | 1,20 FCFA | Papeterie
+4. Stylo bleu | 1,20 FCFA | Papeterie
+5. Stylo bleu | 1,20 FCFA | Papeterie
+-----------------------------------------------
+TOTAL À PAYER : 6,00 FCFA
+===============================================
+Merci pour votre achat et à bientôt !
+===============================================

@@ -1,0 +1,19 @@
+﻿===============================================
+                FACTURE D'ACHAT                
+===============================================
+Date : 25/11/2025 13:08:43
+-----------------------------------------------
+1. Cahier A4 | 2,50 € | Papeterie
+2. Cahier A4 | 2,50 € | Papeterie
+3. Cahier A4 | 2,50 € | Papeterie
+4. Cahier A4 | 2,50 € | Papeterie
+5. Stylo bleu | 1,20 € | Papeterie
+6. Stylo bleu | 1,20 € | Papeterie
+7. Stylo bleu | 1,20 € | Papeterie
+8. Stylo bleu | 1,20 € | Papeterie
+9. Stylo bleu | 1,20 € | Papeterie
+-----------------------------------------------
+TOTAL À PAYER : 16,00 €
+===============================================
+Merci pour votre achat et à bientôt !
+===============================================

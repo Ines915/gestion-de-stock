@@ -1,0 +1,16 @@
+﻿╔═══════════════════════════════════════════════╗
+║           FACTURE D'ACHAT                     ║
+╚═══════════════════════════════════════════════╝
+📅 Date : 25/11/2025 14:13:52
+───────────────────────────────────────────────
+  1. Clavier mécanique                   49,99 FCFA
+     Catégorie: Informatique
+  2. Souris sans fil                     19,99 FCFA
+     Catégorie: Informatique
+  3. Souris sans fil                     19,99 FCFA
+     Catégorie: Informatique
+───────────────────────────────────────────────
+💰 TOTAL À PAYER :      89,97 FCFA
+═══════════════════════════════════════════════
+    Merci pour votre achat et à bientôt ! 🙏    
+═══════════════════════════════════════════════
